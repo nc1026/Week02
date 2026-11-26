@@ -4,6 +4,7 @@ Console.WriteLine(FormatSignal("cargo-deck"));
 
 static string FormatSignal(string source)
 {
-    // TODO: Returner formatert string.
-    return "";
+    string formattedString = $"SIGNAL FROM: {source.ToUpper()}";
+
+    return formattedString;
 }

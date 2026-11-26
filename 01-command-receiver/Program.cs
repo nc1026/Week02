@@ -1,10 +1,16 @@
-while (true)
+string? input = "start";
+
+while (input != "EXIT")
 {
     Console.Write("Command: ");
-    string? command = Console.ReadLine();
+    input = Console.ReadLine();
 
-    // TODO: Avslutt med break når command er EXIT eller null.
-    // TODO: Ellers skriv Received: <command>.
+    if (input != "EXIT" && !string.IsNullOrWhiteSpace(input))
+    {
+        Console.WriteLine();
+        Console.WriteLine("Received:");
+        Console.WriteLine(input);
+    }
 }
 
 Console.WriteLine("Receiver stopped.");

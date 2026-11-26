@@ -9,7 +9,13 @@ List<string> repairs = new List<string>
 
 int jobNumber = 1;
 
-foreach (string repair in repairs)
+for (int i = 0; i < repairs.Count; i++)
 {
-    // TODO: Hopp over kansellerte jobber og nummerer resten.
+    if (!repairs[i].StartsWith("CANCELLED"))
+    {
+        repairs[i] = $"Job {jobNumber}: {repairs[i]}";
+        jobNumber++;
+
+        Console.WriteLine(repairs[i]);
+    }
 }

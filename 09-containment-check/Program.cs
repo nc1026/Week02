@@ -1,16 +1,31 @@
-bool accepted = CanContain(10, 6, 4);
+Tester(10, 6, 4);
+Tester(10, 6, 5);
+Tester(10, 0, 10);
 
-if (accepted)
+static void Tester(int capacity, int occupied, int incoming)
 {
-    Console.WriteLine("ACCEPTED");
-}
-else
-{
-    Console.WriteLine("REJECTED");
+    Console.WriteLine($"Input: Capacity {capacity}, Occupied {occupied}, Incoming {incoming}");
+    
+    bool accepted = CanContain(capacity, occupied, incoming);
+
+    if (accepted)
+    {
+        Console.WriteLine("ACCEPTED");
+    }
+    else
+    {
+        Console.WriteLine("REJECTED");
+    }
 }
 
 static bool CanContain(int capacity, int occupied, int incoming)
 {
-    // TODO
-    return false;
+    if (occupied + incoming <= capacity)
+    {
+        return true;
+    }
+    else
+    {
+        return false;
+    }
 }
