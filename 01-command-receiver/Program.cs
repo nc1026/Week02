@@ -1,6 +1,6 @@
 string? input = "start";
 
-while (input != "EXIT")
+/*while (input != "EXIT")
 {
     Console.Write("Command: ");
     input = Console.ReadLine();
@@ -11,6 +11,22 @@ while (input != "EXIT")
         Console.WriteLine("Received:");
         Console.WriteLine(input);
     }
+}*/
+
+while (true)
+{
+    Console.Write("Command: ");
+    input = Console.ReadLine();
+
+    if (input == "EXIT")
+    {
+        break;
+    }
+
+    Console.WriteLine();
+    Console.WriteLine("Received:");
+    Console.WriteLine(input);
 }
+
 
 Console.WriteLine("Receiver stopped.");

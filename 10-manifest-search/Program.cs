@@ -7,7 +7,7 @@ static bool ContainsItem(List<string> items, string search)
 {
     for (int i = 0; i < items.Count; i++)
     {
-        if (items.ElementAt(i) == search)
+        if (/*items.ElementAt(i)*/ items[i] == search)
         {
             return true;
         }

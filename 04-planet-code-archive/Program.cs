@@ -7,7 +7,7 @@ Console.WriteLine($"FørsteMedIndex: {planetCodes[0]}");
 Console.WriteLine($"Siste: {planetCodes.LastOrDefault()}");
 Console.WriteLine($"SisteMedIndex: {planetCodes[planetCodes.Length -1]}");
 
-for (int i = 0; i < planetCodes.Length - 1; i++)
+for (int i = 0; i < planetCodes.Length; i++)
 {
     if (planetCodes[i] == "KAPPA-9")
     {
